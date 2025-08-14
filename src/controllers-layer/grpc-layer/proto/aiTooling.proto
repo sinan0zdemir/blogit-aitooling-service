@@ -1,0 +1,83 @@
+
+syntax = "proto3";
+
+package aiTooling;
+
+import "google/protobuf/struct.proto";
+import "google/protobuf/timestamp.proto";
+message aiModerationTask {
+    string id = 1;
+    int32 targetType = 2;
+    string targetId = 3;
+    int32 moderationType = 4;
+    int32 moderationStatus = 5;
+    int32 aiProvider = 6;
+    string aiModel = 7;
+    string inputText = 8;
+    google.protobuf.Struct aiRawRequest = 9;
+    google.protobuf.Struct aiRawResponse = 10;
+    google.protobuf.Struct moderationResult = 11;
+    bool flaggedForEscalation = 12;
+}
+message aiCategorizationTask {
+    string id = 1;
+    int32 targetType = 2;
+    string targetId = 3;
+    string inputText = 4;
+    int32 aiProvider = 5;
+    string aiModel = 6;
+    int32 categorizationStatus = 7;
+    google.protobuf.Struct aiRawRequest = 8;
+    google.protobuf.Struct aiRawResponse = 9;
+    google.protobuf.Struct categoryResult = 10;
+}
+message aiTranslationTask {
+    string id = 1;
+    int32 targetType = 2;
+    string targetId = 3;
+    string sourceLanguage = 4;
+    string targetLanguage = 5;
+    string inputText = 6;
+    int32 aiProvider = 7;
+    string aiModel = 8;
+    int32 translationStatus = 9;
+    google.protobuf.Struct aiRawRequest = 10;
+    google.protobuf.Struct aiRawResponse = 11;
+    string translatedText = 12;
+}
+message aiModerationFeedback {
+    string id = 1;
+    string moderationTaskId = 2;
+    string userId = 3;
+    int32 feedbackType = 4;
+    string feedbackText = 5;
+}
+
+
+
+
+
+
+
+message VoidRequest {}
+
+message CurrentUserReply {
+    string userId = 1;
+    string sessionId = 2;
+    string fullname = 3;
+    string email = 4;
+    string roleId = 5;
+    string avatar = 6;
+    bool emailVerified = 7;
+            repeated string userGroupNames = 8;
+    repeated string userGroupIdList = 9;string accessToken = 10;
+}
+
+message HelloMessageReply {
+    string hello = 1;
+}
+
+service aiToolingService {
+    rpc currentUser(VoidRequest) returns (CurrentUserReply);
+    rpc helloMessage(VoidRequest) returns (HelloMessageReply);
+}

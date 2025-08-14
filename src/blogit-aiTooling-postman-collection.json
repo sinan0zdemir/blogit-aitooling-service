@@ -1,0 +1,632 @@
+{
+  "info": {
+    "name": "blogit-aitooling-service API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "getAiModerationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationtasks/:aiModerationTaskId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationtasks",
+            ":aiModerationTaskId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createAiModerationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"targetType\": \"Enum\",\n  \"targetId\": \"ID\",\n  \"moderationType\": \"Enum\",\n  \"moderationStatus\": \"Enum\",\n  \"aiProvider\": \"Enum\",\n  \"aiModel\": \"String\",\n  \"inputText\": \"Text\",\n  \"aiRawRequest\": \"Object\",\n  \"aiRawResponse\": \"Object\",\n  \"moderationResult\": \"Object\",\n  \"flaggedForEscalation\": \"Boolean\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationtasks",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationtasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateAiModerationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"moderationStatus\": \"Enum\",\n  \"aiRawResponse\": \"Object\",\n  \"moderationResult\": \"Object\",\n  \"flaggedForEscalation\": \"Boolean\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationtasks/:aiModerationTaskId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationtasks",
+            ":aiModerationTaskId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteAiModerationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationtasks/:aiModerationTaskId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationtasks",
+            ":aiModerationTaskId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listAiModerationTasks",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationtasks",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationtasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getAiCategorizationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aicategorizationtasks/:aiCategorizationTaskId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aicategorizationtasks",
+            ":aiCategorizationTaskId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createAiCategorizationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"targetType\": \"Enum\",\n  \"targetId\": \"ID\",\n  \"inputText\": \"Text\",\n  \"aiProvider\": \"Enum\",\n  \"aiModel\": \"String\",\n  \"categorizationStatus\": \"Enum\",\n  \"aiRawRequest\": \"Object\",\n  \"aiRawResponse\": \"Object\",\n  \"categoryResult\": \"Object\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//aicategorizationtasks",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aicategorizationtasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateAiCategorizationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"categorizationStatus\": \"Enum\",\n  \"aiRawResponse\": \"Object\",\n  \"categoryResult\": \"Object\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//aicategorizationtasks/:aiCategorizationTaskId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aicategorizationtasks",
+            ":aiCategorizationTaskId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteAiCategorizationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aicategorizationtasks/:aiCategorizationTaskId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aicategorizationtasks",
+            ":aiCategorizationTaskId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listAiCategorizationTasks",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aicategorizationtasks",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aicategorizationtasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getAiTranslationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aitranslationtasks/:aiTranslationTaskId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aitranslationtasks",
+            ":aiTranslationTaskId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createAiTranslationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"targetType\": \"Enum\",\n  \"targetId\": \"ID\",\n  \"sourceLanguage\": \"String\",\n  \"targetLanguage\": \"String\",\n  \"inputText\": \"Text\",\n  \"aiProvider\": \"Enum\",\n  \"aiModel\": \"String\",\n  \"translationStatus\": \"Enum\",\n  \"aiRawRequest\": \"Object\",\n  \"aiRawResponse\": \"Object\",\n  \"translatedText\": \"Text\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//aitranslationtasks",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aitranslationtasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateAiTranslationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"translationStatus\": \"Enum\",\n  \"aiRawResponse\": \"Object\",\n  \"translatedText\": \"Text\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//aitranslationtasks/:aiTranslationTaskId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aitranslationtasks",
+            ":aiTranslationTaskId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteAiTranslationTask",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aitranslationtasks/:aiTranslationTaskId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aitranslationtasks",
+            ":aiTranslationTaskId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listAiTranslationTasks",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aitranslationtasks",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aitranslationtasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getAiModerationFeedback",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationfeedbacks/:aiModerationFeedbackId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationfeedbacks",
+            ":aiModerationFeedbackId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createAiModerationFeedback",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"moderationTaskId\": \"ID\",\n  \"userId\": \"ID\",\n  \"feedbackType\": \"Enum\",\n  \"feedbackText\": \"Text\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationfeedbacks",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationfeedbacks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateAiModerationFeedback",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"feedbackText\": \"Text\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationfeedbacks/:aiModerationFeedbackId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationfeedbacks",
+            ":aiModerationFeedbackId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteAiModerationFeedback",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationfeedbacks/:aiModerationFeedbackId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationfeedbacks",
+            ":aiModerationFeedbackId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listAiModerationFeedback",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//aimoderationfeedback",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "aimoderationfeedback"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
